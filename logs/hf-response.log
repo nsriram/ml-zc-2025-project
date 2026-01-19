@@ -1,0 +1,13 @@
+~/zoomcamp/ml-zc-2025-project/.venv/bin/python3.12 ~/zoomcamp/ml-zc-2025-project/test_hf.py
+Testing Hugging Face Deployment...
+API URL: https://nsriram78-EmployeeAttritionPredictionService.hf.space/predict
+
+Employee 1 Prediction (High Risk Profile):
+Employee likely to stay (attrition probability: 23.91%)
+
+Employee 2 Prediction (Low Risk Profile):
+Employee likely to stay (attrition probability: 2.18%)
+
+✅ Hugging Face deployment test completed!
+
+Process finished with exit code 0

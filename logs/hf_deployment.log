@@ -1,0 +1,59 @@
+~/zoomcamp/ml-zc-2025-project/.venv/bin/python3.12 ~/zoomcamp/ml-zc-2025-project/deploy_hf.py
+Logged in as: nsriram78
+Created deployment folder: service_deployment
+Copied Dockerfile to service_deployment
+Copied pyproject.toml to service_deployment
+Copied uv.lock to service_deployment
+Copied .python-version to service_deployment
+Copied predict.py to service_deployment
+Copied employee_attrition_prediction_model_v1_0.joblib to service_deployment
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B
+New Data Upload               : |          |  0.00B /  0.00B
+
+  ...diction_model_v1_0.joblib:   7%|▋         | 1.05MB / 14.9MB
+
+Processing Files (0 / 1)      :   7%|▋         | 1.05MB / 14.9MB,  874kB/s
+New Data Upload               :   7%|▋         | 1.05MB / 14.9MB,  874kB/s
+
+  ...diction_model_v1_0.joblib:   7%|▋         | 1.05MB / 14.9MB
+
+  ...diction_model_v1_0.joblib:   7%|▋         | 1.05MB / 14.9MB
+
+  ...diction_model_v1_0.joblib:   7%|▋         | 1.05MB / 14.9MB
+
+Processing Files (0 / 1)      :  14%|█▍        | 2.10MB / 14.9MB, 1.05MB/s
+New Data Upload               :  14%|█▍        | 2.10MB / 14.9MB, 1.05MB/s
+
+Processing Files (0 / 1)      :  21%|██        | 3.15MB / 14.9MB, 1.43MB/s
+New Data Upload               :  21%|██        | 3.15MB / 14.9MB, 1.43MB/s
+
+Processing Files (0 / 1)      :  35%|███▌      | 5.25MB / 14.9MB, 2.18MB/s
+New Data Upload               :  35%|███▌      | 5.25MB / 14.9MB, 2.18MB/s
+
+Processing Files (0 / 1)      :  49%|████▉     | 7.34MB / 14.9MB, 2.82MB/s
+New Data Upload               :  49%|████▉     | 7.34MB / 14.9MB, 2.82MB/s
+
+Processing Files (0 / 1)      :  99%|█████████▊| 14.7MB / 14.9MB, 5.24MB/s
+New Data Upload               :  99%|█████████▊| 14.7MB / 14.9MB, 5.24MB/s
+
+  ...diction_model_v1_0.joblib:  99%|█████████▊| 14.7MB / 14.9MB
+
+  ...diction_model_v1_0.joblib:  99%|█████████▊| 14.7MB / 14.9MB
+
+Processing Files (1 / 1)      : 100%|██████████| 14.9MB / 14.9MB, 4.37MB/s
+New Data Upload               : 100%|██████████| 14.9MB / 14.9MB, 4.37MB/s
+
+  ...diction_model_v1_0.joblib: 100%|██████████| 14.9MB / 14.9MB
+
+  ...diction_model_v1_0.joblib: 100%|██████████| 14.9MB / 14.9MB
+
+Processing Files (1 / 1)      : 100%|██████████| 14.9MB / 14.9MB, 3.91MB/s
+New Data Upload               : 100%|██████████| 14.9MB / 14.9MB, 3.91MB/s
+  ...diction_model_v1_0.joblib: 100%|██████████| 14.9MB / 14.9MB
+
+=== Hugging Face Upload Response ===
+Response: https://huggingface.co/spaces/nsriram78/EmployeeAttritionPredictionService/commit/331a11b949e965d66b920e81537e7ac4806adc24
+Space URL: https://huggingface.co/spaces/nsriram78/EmployeeAttritionPredictionService
+Deployment completed successfully!
+
+Process finished with exit code 0

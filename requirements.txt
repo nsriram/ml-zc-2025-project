@@ -1,0 +1,14 @@
+jupyter
+tqdm
+pandas
+numpy
+scikit-learn
+xgboost
+seaborn
+matplotlib
+joblib
+setuptools<81
+fastapi
+uvicorn
+huggingface_hub
+dotenv

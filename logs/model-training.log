@@ -1,0 +1,11 @@
+~zoomcamp/ml-zc-2025-project/.venv/bin/python ~/zoomcamp/ml-zc-2025-project/train.py
+pandas==2.3.3
+numpy==2.4.1
+sklearn==1.6.1
+Data loaded successfully.
+Fitting 5 folds for each of 216 candidates, totalling 1080 fits
+Model trained successfully.
+Model best estimator extracted.
+Model saved to employee_attrition_prediction_model_v1_0.joblib successfully.
+
+Process finished with exit code 0

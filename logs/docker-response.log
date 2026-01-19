@@ -1,0 +1,8 @@
+~/zoomcamp/ml-zc-2025-project/.venv/bin/python ~/zoomcamp/ml-zc-2025-project/test.py
+Employee 1 Prediction (High Risk Profile):
+Employee likely to stay (attrition probability: 23.91%)
+
+Employee 2 Prediction (Low Risk Profile):
+Employee likely to stay (attrition probability: 2.18%)
+
+Process finished with exit code 0
